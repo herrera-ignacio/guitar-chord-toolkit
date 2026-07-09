@@ -8,7 +8,8 @@
     "scheme": "guitarchordtoolkit",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.ignacioromanherrera.guitar-chord-toolkit"
     },
     "android": {
       "adaptiveIcon": {
@@ -39,6 +40,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1f22d06d-41da-4573-b485-e31fae640299"
+      }
+    },
+    "owner": "ignacioromanherrera"
   }
 }
